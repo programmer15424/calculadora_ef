@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #252542);
+    color: #fff;
+}
+
+.calculadora {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 24px;
+    width: 340px;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3);
+}
+
+.pantalla {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+    padding: 24px 20px;
+    font-size: 3rem;
+    text-align: right;
+    margin-bottom: 24px;
+    word-break: break-all;
+    overflow-wrap: break-word;
+    min-height: 96px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    color: #e2e8f0;
+    letter-spacing: 2px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.btn {
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.05);
+    font-size: 1.5rem;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 16px;
+    padding: 16px;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.operacion {
+    color: #00d2ff;
+    font-weight: 500;
+}
+
+.operador {
+    background: rgba(58, 134, 255, 0.2);
+    color: #3a86ff;
+    font-weight: 600;
+}
+
+.operador:hover {
+    background: rgba(58, 134, 255, 0.3);
+}
+
+.igual {
+    background: linear-gradient(135deg, #00d2ff, #3a86ff);
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 8px 16px rgba(58, 134, 255, 0.3);
+}
+
+.igual:hover {
+    background: linear-gradient(135deg, #00e0ff, #4b92ff);
+    box-shadow: 0 10px 20px rgba(58, 134, 255, 0.4);
+}
+
+.cero {
+    grid-column: span 2;
+    justify-content: flex-start;
+    padding-left: 32px;
+}
